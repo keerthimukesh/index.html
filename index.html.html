@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(to bottom right, #ff9a9e, #fad0c4);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: 'Segoe UI', sans-serif;
+        overflow: hidden;
+    }
+
+    .container {
+        text-align: center;
+        color: white;
+    }
+
+    .bouquet {
+        font-size: 100px;
+        cursor: pointer;
+        transition: transform 0.5s;
+    }
+
+    .bouquet:hover {
+        transform: scale(1.2);
+    }
+
+    .letter {
+        display: none;
+        margin-top: 20px;
+        background: rgba(255, 255, 255, 0.9);
+        color: #d6336c;
+        padding: 20px;
+        border-radius: 15px;
+        width: 300px;
+        margin-left: auto;
+        margin-right: auto;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="bouquet" onclick="openLetter()">💐</div>
+    <h2>Click the bouquet ❤️</h2>
+
+    <div class="letter" id="loveLetter">
+        <p>
+        Dear Beloved,<br><br>
+        You are the most beautiful chapter of my life written by God when he sent you into my life....! 
+        I thought I was just a chapter you read and kept aside &lt;3. 
+        If I could take back that moment and replace it with gentleness, I would. 
+        You deserved love, not pain. 
+        I’m truly sorry, and your silence — I am the reason for it — and that really makes me think about everything. 
+        I know we couldn’t rewrite time, and I don’t even know if a simple sincere sorry will fix everything.<br><br>
+        (I HOPE) HAPPY VALENTINE'S DAY<br><br>
+
+        Sincerely,<br>
+        your kmcp
+        </p>
+    </div>
+</div>
+
+<script>
+function openLetter() {
+    document.getElementById("loveLetter").style.display = "block";
+}
+</script>
+
+</body>
+</html>
